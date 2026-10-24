@@ -1,0 +1,126 @@
+/* Main */
+main {
+    margin-top: 0px;
+}
+
+/* Header */ 
+.header {
+    margin-top: 10px;
+    align-items: center;
+    text-align: center;
+    padding: 80px;
+}
+
+.header-content {
+    background-color: #ede8df;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.header-left {
+    float: left;
+    flex: 1;
+    text-align: center;
+}
+
+.header-right {
+    float: right;
+    flex: 1;
+    text-align: center;
+}
+
+.laptop-mockup {
+    max-width: 80%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Title Banners */ 
+.banner {
+    background-color: #acbda1;
+    width: 45%;
+    border-radius: 0px 25px 25px 0px;
+    padding: 10px 40px;
+    text-align: right;
+}
+
+/* Info Boxes */
+.info-box {
+    background-color: #ede8df;
+    margin: 30px 80px;;
+    padding: 30px 80px;
+    border-radius: 25px;
+}
+
+.design-info-box {
+ background-color: #ede8df;
+}
+
+/* Mood Board*/
+.mood-board {
+    max-width: 800px;
+}
+
+.mood-board-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+ /* grid-auto-rows: 200px;*/
+  gap: 12px;
+  align-items: start;
+}
+
+.mood-board-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.big-vertical {
+  grid-row: span 3;
+  grid-column: span 1;
+}
+
+.small {
+  grid-row: span 1;
+}
+
+.small-horizontal {
+  grid-column: span 2;
+}
+
+.wide {
+  grid-row: span 2;
+  grid-column: span 2;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  width: 100%;
+  height: 100px;
+}
+
+.swatch {
+  height: 100px;
+}
+
+
+
+/* Tech Box */
+.tech-stack {
+    margin: 20px 65px;
+    display: flex;
+}
+
+.tech-box {
+    background-color: #ede8df;
+    width: 25%;
+    text-align: center;
+    margin: 15px;
+    padding: 20px 20px 150px 20px;
+    border-radius: 25px;
+}

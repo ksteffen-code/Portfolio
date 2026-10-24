@@ -1,0 +1,76 @@
+.header {
+    position: relative;
+    margin: 80px 100px;
+}
+
+.header-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    margin-top: 75px;
+    padding: 20px 40px;
+    width: 50%;
+    background-color: #ede8df;
+    border-radius: 30px;
+}
+
+/*Section 1*/
+.about {
+    background-color: #ede8df;
+    padding: 30px 150px;
+}
+
+/*Section 2*/
+
+/*Section 3 */
+.projects {
+    padding: 0px 50px;
+    margin: 0px 20px;
+}
+
+.banner {
+    background-color: #acbda1;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 30px;
+    gap: 20px;
+}
+
+.banner button {
+    background-color: transparent;
+    margin-right: 0px;
+    font-size: 20px;
+}
+
+.work {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e6ede6;
+    border-radius: 20px;
+    padding: 40px;
+    margin: 20px 0px;
+}
+
+.work-info {
+   padding: 20px;
+   text-align: center;
+   width: 50%;
+}
+
+.work-image {
+    float: right;
+}
+
+.work-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: auto;
+    display: block;
+    margin-right: 75px;
+    border-radius: 15px;
+}
