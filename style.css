@@ -1,112 +1,124 @@
 /* General */
-html, body {
-    margin: 0;
-    padding: 0;
+html,
+body {
+  margin: 0;
+  padding: 0;
 }
 
 a {
-    text-decoration: none;
+  text-decoration: none;
 }
 
 button {
-    display: block;
-    background-color: #e5b045;
-    border: none;
-    padding: 15px 40px;
-    border-radius: 20px;
-    font-size: 16px;
-    margin: 0 auto;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+:root {
+  --forest: #354a3d;
+  --sage: #ccd6c6;
+  --taupe: #cdbba8;
+  --ivory: #f1ede5;
+  --gold: #e5b448;
 }
 
 /* Typography */
-
 @font-face {
-  font-family: "Anstery"; 
-  src: url("../font/AnsteryScript.otf") format('opentype');
-  font-weight: normal;
+  font-family: "Noah Text";
+  src: url("assets/font/Noah Text Thin.otf") format("opentype");
+  font-weight: 400;
   font-style: normal;
 }
 
-h1, h2, h3, p, a, button, figcaption, label {
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 200;
-    font-style: normal;
-    line-height: 30px;
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Thasadith", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  line-height: 6rem;
+  letter-spacing: 0.08em;
 }
 
 h2 {
-    font-family: "Anstery";
-    font-size: 50px;
+  font-size: 25px;
+  line-height: 1.2;
 }
 
-h3 {
-    font-size: 25px;
+h3,
+h5 {
+  font-size: 60px;
+  line-height: 0;
 }
 
-.greeting-font {
-    font-family: "Anstery";
-    font-size: 50px;
+h5 {
+  font-size: 25px;
+}
+
+h4 {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+p,
+ul,
+button {
+  font-family: "Noah Text", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
 }
 
 /* Nav */
 nav {
-    background-color: #51624f;
-    padding: 5px 30px;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0rem 2rem;
 }
 
 nav a {
-    color: #ede8df;
-    padding: 0px 16px;
-    font-size: 28px;
+  display: block;
+  padding: 0.5rem 1.1rem;
+  color: var(--ivory);
+  font-size: 1.5rem;
 }
 
 nav button {
-    background-color: #ede8df;
-    font-size: 24px;
-    padding: 15px 20px;
-    border-radius: 25px;
+  background-color: var(--ivory);
+  font-size: 24px;
+  padding: 10px 20px;
+  border-radius: 20px;
 }
 
-.nav-links {
-    display: flex;
-    gap: 1.5rem;
-    align-items: center;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+nav ul {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  list-style: none;
 }
 
-.nav-links li {
-    display: flex;
-    align-items: center;
-}
-
-.nav-right {
-    padding: 0px 15px;
-}
-
-.nav-padding {
-    padding: 20px;
-}
-
-.nav-right a:hover {
-    background-color: green;
+nav li:hover {
+  background-color: var(--ivory);
+  border-radius: 20px;
+  color: var(--forest);
 }
 
 /* Main */
 main {
-    position: relative;
-    margin-top: 700px;
+  margin: 50px 20px;
 }
 
 /* Footer */
 footer {
-    background-color: #51624f;
-    text-align: center;
-    padding: 40px;
+  background-color: #51624f;
+  text-align: center;
+  padding: 40px;
 }
+
+/*Responsiveness */
