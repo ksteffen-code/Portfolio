@@ -1,18 +1,33 @@
 /* General */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
 html,
 body {
   margin: 0;
   padding: 0;
 }
 
+body {
+  background-color: var(--ivory);
+  color: var(--forest);
+  font-family: "Noah Text", "Thasadith", sans-serif;
+}
+
 a {
+  color: inherit;
   text-decoration: none;
 }
 
-button {
-  border: none;
-  border-radius: 20px;
-  font-size: 16px;
+img {
+  display: block;
+  max-width: 100%;
 }
 
 :root {
@@ -21,6 +36,10 @@ button {
   --taupe: #cdbba8;
   --ivory: #f1ede5;
   --gold: #e5b448;
+
+  --radius-lg: 1.75rem;
+  --radius-md: 1.25rem;
+  --section-pad: clamp(1.5rem, 5vw, 4rem);
 }
 
 /* Typography */
@@ -29,6 +48,7 @@ button {
   src: url("assets/font/Noah Text Thin.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 h1,
@@ -39,86 +59,303 @@ h5 {
   font-family: "Thasadith", sans-serif;
   font-weight: 400;
   font-style: normal;
-  font-size: 80px;
-  line-height: 6rem;
   letter-spacing: 0.08em;
+  font-size: clamp(2.75rem, 7vw, 5rem);
+  line-height: 1.1;
+  margin: 0;
 }
 
 h2 {
-  font-size: 25px;
+  font-size: 1.5rem;
   line-height: 1.2;
 }
 
-h3,
-h5 {
-  font-size: 60px;
-  line-height: 0;
-}
-
-h5 {
-  font-size: 25px;
+h3 {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  line-height: 1.1;
+  margin: 1rem 0;
 }
 
 h4 {
-  font-size: 20px;
+  font-size: 1.23rem;
   line-height: 1.2;
+}
+
+h5 {
+  font-size: 1.5rem;
+  line-height: 1.2rem;
 }
 
 p,
 ul,
-button {
-  font-family: "Noah Text", sans-serif;
+button,
+.btn {
+  font-family:
+    "Noah Text",
+    "Thasadith" sans-serif;
   font-weight: 400;
   font-style: normal;
-  font-size: 20px;
+  font-size: 1.25rem;
+}
+
+.btn,
+button {
+  border: 1.5px solid transparent;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  line-height: 1.2;
+  text-align: center;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    opacity 0.2s;
+}
+
+.btn-light {
+  background-color: var(--ivory);
+  color: var(--forest);
+}
+
+.btn-light:hover {
+  background-color: var(--taupe);
+}
+
+.btn-dark {
+  background-color: var(--forest);
+  border-color: var(--forest);
+  color: var(--ivory);
+}
+
+.btn-dark:hover {
+  background-color: transparent;
+  color: var(--forest);
+}
+
+.btn-outline {
+  border-color: var(--forest);
+  color: var(--forest);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 1.1rem;
+}
+
+.btn-outline:hover {
+  background-color: var(--forest);
+  color: var(--ivory);
+}
+
+.btn-secondary {
+  color: var(--ivory);
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  padding-left: 0;
+}
+
+.btn-secondary:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+}
+
+.btn-arrow {
+  font-size: 1.9rem;
+  line-height: 0;
+  vertical-align: -0.1em;
 }
 
 /* Nav */
-nav {
+.site-nav {
   grid-column: 1 / -1;
+  position: relative;
+  z-index: 10;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0rem 2rem;
-}
-
-nav a {
-  display: block;
-  padding: 0.5rem 1.1rem;
+  padding: 0.5rem clamp(1rem, 3vw, 2rem);
   color: var(--ivory);
-  font-size: 1.5rem;
 }
 
-nav button {
-  background-color: var(--ivory);
-  font-size: 24px;
-  padding: 10px 20px;
-  border-radius: 20px;
+.site-nave .logo img {
+  height: 4rem;
+  width: auto;
 }
 
-nav ul {
+.site-nav ul {
   display: flex;
   gap: 0.5rem;
   align-items: center;
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-nav li:hover {
-  background-color: var(--ivory);
-  border-radius: 20px;
-  color: var(--forest);
+.site-nav ul a:not(.btn) {
+  display: block;
+  padding: 0.5rem 1.1rem;
+  font-size: 1.5rem;
+}
+
+.site-nav ul a:not(.btn):hover {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.site-nav .btn {
+  font-size: 1.5rem;
+  padding: 0.6rem 1.25rem;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0.75rem;
+}
+
+.menu-toggle span,
+.menu-toggle span::before,
+.menu-toggle span::after {
+  display: block;
+  width: 1.75rem;
+  height: 2px;
+  background: var(--ivory);
+  position: relative;
+  transition:
+    transform 0.2s,
+    background-color 0.2s;
+}
+
+.menu-toggle span::before,
+.menu-toggle span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.menu-toggle span::before {
+  top: -8px;
+}
+
+.menu-toggle span::after {
+  top: 8px;
+}
+
+.menu-toggle[aria-expanded="true"] span {
+  background-color: transparent;
+}
+
+.menu-toggle[aria-expanded="true"] span::before {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span::after {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .site-nav ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    padding: 1rem 1.5rem 2rem;
+    background-color: var(--moss);
+  }
+
+  .site-nav ul.open {
+    display: flex;
+  }
 }
 
 /* Main */
 main {
-  margin: 50px 20px;
+  margin: 0;
 }
 
 /* Footer */
 footer {
-  background-color: #51624f;
-  text-align: center;
-  padding: 40px;
+  background-color: var(--forest);
+  color: var(--ivory);
+  padding: clamp(2rem, 5vw, 3.5rem);
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  align-items: center;
+  gap: 2rem;
 }
 
-/*Responsiveness */
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links {
+  padding-left: clamp(0rem, 4vw, 3rem);
+}
+
+.footer-links li {
+  line-height: 2.4rem;
+  font-size: 1.5rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.footer-logo img {
+  width: min(100%, 22rem);
+  margin: 0 auto;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.social-links img {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+@media (max-width: 800px) {
+  footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+  }
+
+  .footer-links {
+    padding-left: 0;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,9 +1,14 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" href="images/logo/favicon.png" type="image/x-icon" />
+    <meta name="description" content="Kaylee Steffen - front-end developer" />
+    <link
+      rel="icon"
+      href="assets/images/logo/favicon.png"
+      type="image/x-icon"
+    />
     <title>Kaylee Steffen</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,27 +23,43 @@
   <body>
     <!--HEADER/NAVIGATION-->
     <header class="hero">
-      <nav>
-        <a href="home.html"><img src="assets/logo/nav.svg" alt="Logo" /></a>
-        <ul>
+      <nav class="site-nav" aria-label="Main">
+        <a href="home.html"
+          ><img src="assets/images/logo/nav.svg" alt="Logo"
+        /></a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Menu"
+        >
+          <span></span>
+        </button>
+        <ul class="nav-links">
           <li>
-            <a href="#experience" class="nav-padding">Experience</a>
+            <a href="#skills" class="nav-padding">Experience</a>
           </li>
           <li>
-            <a href="#work" class="nav-padding">Projects</a>
+            <a href="#projects" class="nav-padding">Projects</a>
           </li>
           <li>
             <a href="#about" class="nav-padding">About</a>
           </li>
           <li>
-            <a href="contact.html"><button>Contact Me</button></a>
+            <a href="contact.html" class="btn btn-light">Contact Me</a>
           </li>
         </ul>
       </nav>
-      <div class="hero-bg"></div>
-      <div class="portrait">
-        <img src="assets/images/header/header.jpg" />
+
+      <div class="hero-media">
+        <div class="portrait">
+          <img
+            src="assets/images/header/header.jpg"
+            alt="Kaylee Steffen standing in front of a wall of ivy."
+          />
+        </div>
       </div>
+
       <div class="hero-text">
         <h1>
           Kaylee <br />
@@ -49,25 +70,23 @@
           eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing
           elit, sed do eiusmod tempor.
         </p>
-        <a href="contact.html"
-          ><button>
-            Get in Touch <span style="font-size: 30px">&rsaquo;&rsaquo;</span>
-          </button></a
-        >
+        <a href="contact.html" class="btn btn-secondary">
+          Get in Touch
+          <span class="btn-arrow" aria-hidden="true">&rsaquo;&rsaquo;</span>
+        </a>
       </div>
     </header>
-    <main>
-      <section class="about">
+
+    <main id="main">
+      <section class="about" id="about">
         <div class="about-left">
-          <h2>// About Me</h2>
+          <h2 class="section-label">// About Me</h2>
           <h3>Hi, I'm Kaylee</h3>
           <h4>Front-End Developer / Lifelong Learner</h4>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor. sed do eiusmod tempor. Lorem ipsum dolor sit amet,
-            consectetur adipiscing elit, sed do eiusmod tempor. sed do eiusmod.
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor. sed do eiusmod.
+            I am currently a student at Dakota State University majoring in
+            Computer Information Systems: Application Development and minoring
+            in Web Development.
           </p>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -75,29 +94,33 @@
             consectetur adipiscing elit, sed do eiusmod tempor.
           </p>
           <div class="about-actions">
-            <a href="#about"><button>Learn More</button></a>
-            <a href="#work"><button>My Projects</button></a>
+            <a href="#about" class="btn btn-dark">Learn More</a>
+            <a href="#work" class="btn btn-dark">My Projects</a>
           </div>
         </div>
+
         <div class="about-right">
           <div class="about-image">
             <img
               src="assets/images/about/profile.jpg"
-              alt="Kaylee Steffen"
+              alt="Kaylee Steffen walking through a field"
               class="about-photo"
+              loading="lazy"
             />
             <p class="note">Better web experience through thoughtful design</p>
             <img
-              src="assets/images/about/flower-icon.jpg"
+              src="assets/images/about/flower-icon.png"
               alt=""
               class="flower"
+              loading="lazy"
             />
           </div>
+
           <div class="beyond-code">
-            <h4>Beyond Code</h4>
+            <h4 class="section-label">Beyond Code</h4>
             <div class="beyond-code-item">
               <div class="icon">
-                <img src="assets/images/about/reading.svg" alt="Reading" />
+                <img src="assets/images/about/book.svg" alt="Reading" />
               </div>
               <div class="text">
                 <h5>I'm always reading</h5>
@@ -133,7 +156,7 @@
             </div>
             <div class="beyond-code-item">
               <div class="icon">
-                <img src="assets/images/about/crafting.svg" alt="Crafting" />
+                <img src="assets/images/about/crafts.svg" alt="Crafting" />
               </div>
               <div class="text">
                 <h5>I love crafting</h5>
@@ -146,31 +169,52 @@
           </div>
         </div>
       </section>
-      <section class="tech-stack">
+
+      <section class="tech-stack" id="skills">
         <div class="tech-left">
-          <h2>// My Skills</h2>
+          <h2 class="section-label">// My Skills</h2>
           <h3>Tech Stack</h3>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor. sed do eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor. sed do eiusmod tempor.
+            eiusmod tempor. sed do eiusmod tempor. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit, sed do eiusmod tempor. sed do eiusmod
+            tempor.
           </p>
         </div>
         <div class="tech-right">
-          <div class="filters">
-            <button class="active" data-target="t1">
+          <div class="filters" role="tablist" aria-label="Skill categories">
+            <button
+              class="active"
+              role="tab"
+              id="tab-t1"
+              aria-selected="true"
+              area-controls="t1"
+              data-target="t1"
+            >
               <img
                 src="assets/images/tech/frontend.svg"
                 alt="Front-End"
               />Front-End
             </button>
-            <button class="inactive" data-target="t2">
+            <button
+              role="tab"
+              id="tab-t2"
+              aria-selected="false"
+              aria-controls="t2"
+              data-target="t2"
+            >
               <img
                 src="assets/images/tech/backend.svg"
                 alt="Back-End"
               />Back-End
             </button>
-            <button class="inactive" data-target="t3">
+            <button
+              role="tab"
+              id="tab-t3"
+              aria-selected="false"
+              aria-controls="t3"
+              data-target="t3"
+            >
               <img
                 src="assets/images/tech/tools.svg"
                 alt="Tools & Workflow"
@@ -179,27 +223,32 @@
           </div>
 
           <!--Front-End-->
-          <div class="tech-items active" id="t1">
+          <div
+            class="tech-items active"
+            id="t1"
+            role="tabpanel"
+            aria-labelledby="tab-t1"
+          >
             <div class="tech-item">
-              <img src="assets/images/tech/html.png" alt="HTML" />
+              <img src="assets/images/tech/html.png" alt="" />
               <p>HTML</p>
-              <span class="dots" data-level="2"></span>
+              <span class="dots" data-level="3"></span>
               <p>Intermediate</p>
             </div>
             <div class="tech-item">
-              <img src="assets/images/tech/css.png" alt="CSS" />
+              <img src="assets/images/tech/css.png" alt="" />
               <p>CSS</p>
-              <span class="dots" data-level="2"></span>
+              <span class="dots" data-level="3"></span>
               <p>Intermediate</p>
             </div>
-            <div class="tech-item"">
-              <img src="assets/images/tech/javascript.png" alt="JavaScript" />
+            <div class="tech-item">
+              <img src="assets/images/tech/javascript.png" alt="" />
               <p>JavaScript</p>
-              <span class="dots" data-level="1"></span>
+              <span class="dots" data-level="2"></span>
               <p>Beginner</p>
             </div>
             <div class="tech-item">
-              <img src="assets/images/tech/react.png" alt="React" />
+              <img src="assets/images/tech/react.png" alt="" />
               <p>React</p>
               <span class="dots" data-level="1"></span>
               <p>Beginner</p>
@@ -207,116 +256,234 @@
           </div>
 
           <!--Back-End-->
-          <div class="tech-items" id="t2">
+          <div
+            class="tech-items"
+            id="t2"
+            role="tabpanel"
+            aria-labelledby="tab-t2"
+          >
             <div class="tech-item">
-                <img src="assets/images/tech/python.png" alt="Python" />
-                <p>Python</p>
-                <span class="dots" data-level="1"></span>
-                <p>Beginner</p>
+              <img src="assets/images/tech/python.png" alt="" />
+              <p>Python</p>
+              <span class="dots" data-level="2"></span>
+              <p>Beginner</p>
             </div>
             <div class="tech-item">
-                <img src="assets/images/tech/csharp.png" alt="C#" />
-                <p>C#</p>
-                <span class="dots" data-level="2"></span>
-                <p>Intermediate</p>
-            </div>
-            <div class="tech-item"">
-                <img src="assets/images/tech/sql.png" alt="SQL" />
-                <p>SQL</p>
-                <span class="dots" data-level="1"></span>
-                <p>Beginner</p>
+              <img src="assets/images/tech/csharp.png" alt="" />
+              <p>C#</p>
+              <span class="dots" data-level="3"></span>
+              <p>Intermediate</p>
             </div>
             <div class="tech-item">
-                <img src="assets/images/tech/C.png" alt="C" />
-                <p>C</p>
-                <span class="dots" data-level="1"></span>
-                <p>Beginner</p>
+              <img src="assets/images/tech/sql.png" alt="" />
+              <p>SQL</p>
+              <span class="dots" data-level="2"></span>
+              <p>Beginner</p>
+            </div>
+            <div class="tech-item">
+              <img src="assets/images/tech/C.png" alt="" />
+              <p>C</p>
+              <span class="dots" data-level="2"></span>
+              <p>Beginner</p>
             </div>
           </div>
 
           <!--Tools & Workflow -->
-          <div class="tech-items" id="t3">
+          <div
+            class="tech-items"
+            id="t3"
+            role="tabpanel"
+            aria-labelledby="tab-t3"
+          >
             <div class="tech-item">
-              <img src="assets/images/tech/git.png" alt="Git" />
+              <img src="assets/images/tech/git.png" alt="" />
               <p>Git</p>
-              <span class="dots" data-level="2"></span>
+              <span class="dots" data-level="3"></span>
               <p>Intermediate</p>
             </div>
             <div class="tech-item">
-              <img src="assets/images/tech/vscode.png" alt="VS Code" />
+              <img src="assets/images/tech/vscode.png" alt="" />
               <p>VS Code</p>
-              <span class="dots" data-level="2"></span>
+              <span class="dots" data-level="3"></span>
               <p>Intermediate</p>
             </div>
             <div class="tech-item">
               <img src="assets/images/tech/vs.png" alt="VS" />
-              <p>VS</p>
-              <span class="dots" data-level="2"></span>
+              <p>Visual Studio</p>
+              <span class="dots" data-level="3"></span>
               <p>Intermediate</p>
             </div>
             <div class="tech-item">
-              <img src="assets/images/tech/Figma.png" alt="Figma" />
+              <img src="assets/images/tech/Figma.png" alt="" />
               <p>Figma</p>
-              <span class="dots" data-level="1"></span>
+              <span class="dots" data-level="2"></span>
               <p>Beginner</p>
             </div>
           </div>
         </div>
       </section>
-      <section class="projects">
+
+      <!--Projects Section-->
+      <section class="projects" id="projects">
         <div class="projects-header">
-          <h2>// Featured Projects</h2>
+          <h2 class="section-label">// Featured Projects</h2>
           <h3>Recent Work</h3>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor. sed do eiusmod tempor.
+            eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing
+            elit, sed do eiusmod tempor. Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor.
           </p>
-          <button>View All Projects &#8594;</button>
+          <a href="projects.html" class="btn btn-outline"
+            >View All Projects <span aria-hidden="true">&#8594;</span></a
+          >
         </div>
-        <div class="projects-list">
-          <div class="project-card">
-            <img src="assets/images/projects/project1.jpg" alt="Project 1" />
-            <h4>Booked</h4>
-            <p>Project description goes here.</p>
-            <div class="tech-used">
-              <img src="assets/images/tech/html.png" alt="HTML" />
-              <img src="assets/images/tech/css.png" alt="CSS" />
-              <img src="assets/images/tech/javascript.png" alt="JavaScript" />
+
+        <div class="carousel">
+          <div class="carousel-controls">
+            <button
+              class="carousel-btn"
+              id="projPrev"
+              aria-label="Previous projects"
+            >
+              &#8249;
+            </button>
+            <button
+              class="carousel-btn"
+              id="projNext"
+              aria-label="Next projects"
+            >
+              &#8250;
+            </button>
+          </div>
+
+          <div class="projects-list" id="projectsList">
+            <div class="project-card" tabindex="0">
+              <div class="project-card-inner">
+                <div class="project-front">
+                  <img
+                    src="assets/images/project-profile/booked.png"
+                    alt=""
+                    class="project-thumbnail"
+                    loading="lazy"
+                  />
+                  <div class="project-info">
+                    <h4>Booked</h4>
+                    <p>Project description goes here.</p>
+                    <div class="tech-used">
+                      <img src="assets/images/tech/html.png" alt="HTML" />
+                      <img src="assets/images/tech/css.png" alt="CSS" />
+                      <img
+                        src="assets/images/tech/javascript.png"
+                        alt="JavaScript"
+                      />
+                    </div>
+
+                    <p class="status in-progress">
+                      <span class="dot"></span>In Progress
+                    </p>
+                  </div>
+                </div>
+                <div class="project-back">
+                  <p>Additional project details go here.</p>
+                </div>
+              </div>
             </div>
-            <span></span>
-            <p>In Progress</p>
-          </div>
-          <div class="project-card">
-            <img src="assets/images/projects/project2.jpg" alt="Project 2" />
-            <h4>Brooke Vogl Realty</h4>
-            <p>Project description goes here.</p>
-            <div class="tech-used">
-              <img src="assets/images/tech/html.png" alt="HTML" />
-              <img src="assets/images/tech/css.png" alt="CSS" />
-              <img src="assets/images/tech/javascript.png" alt="JavaScript" />
+
+            <div class="project-card" tabindex="0">
+              <div class="project-card-inner">
+                <div class="project-front">
+                  <img
+                    src="assets/images/project-profile/brooke-realty.png"
+                    alt=""
+                    class="project-thumbnail"
+                    loading="lazy"
+                  />
+                  <div class="project-info">
+                    <h4>Brooke Vogl Realty</h4>
+                    <p>Project description goes here.</p>
+                    <div class="tech-used">
+                      <img src="assets/images/tech/html.png" alt="HTML" />
+                      <img src="assets/images/tech/css.png" alt="CSS" />
+                      <img
+                        src="assets/images/tech/javascript.png"
+                        alt="JavaScript"
+                      />
+                    </div>
+                    <p class="status in-progress">
+                      <span class="dot"></span>In Progress
+                    </p>
+                  </div>
+                </div>
+                <div class="project-back">
+                  <p>Additional project details go here.</p>
+                </div>
+              </div>
             </div>
-            <span></span>
-            <p>In Progress</p>
-          </div>
-          <div class="project-card">
-            <img src="assets/images/projects/project3.jpg" alt="Project 3" />
-            <h4>Travel Europe</h4>
-            <p>Project description goes here.</p>
-          </div>
-          <div class="project-card">
-            <img src="assets/images/projects/project4.jpg" alt="Project 4" />
-            <h4>Personal Library Tracker</h4>
-            <p>Project description goes here.</p>
-            <div class="tech-used">
-              <img src="assets/images/tech/html.png" alt="HTML" />
-              <img src="assets/images/tech/css.png" alt="CSS" />
-              <img src="assets/images/tech/javascript.png" alt="JavaScript" />
+
+            <div class="project-card" tabindex="0">
+              <div class="project-card-inner">
+                <div class="project-front">
+                  <img
+                    src="assets/images/project-profile/travel-europe.png"
+                    alt=""
+                    class="project-thumbnail"
+                    loading="lazy"
+                  />
+                  <div class="project-info">
+                    <h4>Travel Europe</h4>
+                    <p>Project description goes here.</p>
+                    <div class="tech-used">
+                      <img src="assets/images/tech/html.png" alt="HTML" />
+                      <img src="assets/images/tech/css.png" alt="CSS" />
+                      <img
+                        src="assets/images/tech/javascript.png"
+                        alt="JavaScript"
+                      />
+                    </div>
+                    <p class="status coming-soon">
+                      <span class="dot"></span>Coming Soon
+                    </p>
+                  </div>
+                </div>
+                <div class="project-back">
+                  <p>Additional project details go here.</p>
+                </div>
+              </div>
             </div>
-            <span></span>
-            <p>Coming Soon</p>
-          </div>
-          <!--<div class="project-card">
-            <img src="assets/images/projects/project5.jpg" alt="Project 5" />
+
+            <div class="project-card" tabindex="0">
+              <div class="project-card-inner">
+                <div class="project-front">
+                  <img
+                    src="assets/images/project-profile/library-tracker.jpg"
+                    alt=""
+                    class="project-thumbnail"
+                    loading="lazy"
+                  />
+                  <div class="project-info">
+                    <h4>Personal Library Tracker</h4>
+                    <p>Project description goes here.</p>
+                    <div class="tech-used">
+                      <img src="assets/images/tech/html.png" alt="HTML" />
+                      <img src="assets/images/tech/css.png" alt="CSS" />
+                      <img
+                        src="assets/images/tech/javascript.png"
+                        alt="JavaScript"
+                      />
+                    </div>
+                    <p class="status coming-soon">
+                      <span class="dot"></span>Coming Soon
+                    </p>
+                  </div>
+                </div>
+                <div class="project-back">
+                  <p>Additional project details go here.</p>
+                </div>
+              </div>
+            </div>
+            <!--<div class="project-card">
+            <img src="assets/images/project-profile/project5.jpg" alt="Project 5" />
             <h4>Project 5</h4>
             <div class="tech-used">
               <img src="assets/images/tech/html.png" alt="HTML" />
@@ -326,9 +493,42 @@
             <span></span><p>Coming Soon</p>
             <p>Project description goes here.</p>
           </div>-->
+          </div>
         </div>
       </section>
     </main>
-    <footer></footer>
+
+    <footer>
+      <ul class="footer-links">
+        <li><a href="#skills">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-logo">
+        <img src="assets/images/logo/footer.png" alt="Kaylee Steffen" />
+      </div>
+      <ul class="social-links">
+        <!-- ✱ CHANGED: aria-labels (icon-only links) + rel="noopener noreferrer" on target=_blank -->
+        <li>
+          <a
+            href="https://github.com/ksteffen-code"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><img src="assets/images/footer/github.png" alt=""
+          /></a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/kaylee-steffen2435"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><img src="assets/images/footer/linkedin.png" alt=""
+          /></a>
+        </li>
+      </ul>
+    </footer>
   </body>
 </html>

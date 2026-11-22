@@ -1,22 +1,90 @@
+/*Mobile Nav */
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+function setMenu(open) {
+  menuToggle.setAttribute("aria-expanded", String(open));
+  navLinks.classList.toggle("open", open);
+}
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    setMenu(menuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  navLinks
+    .querySelectorAll("a")
+    .forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setMenu(false);
+  });
+}
+
+/*Tech Stack Tabs*/
 const tabs = document.querySelectorAll(".filters button");
 const techItems = document.querySelectorAll(".tech-items");
 
 tabs.forEach((btn) => {
   btn.addEventListener("click", () => {
-    tabs.forEach((b) => b.classList.remove("active"));
+    tabs.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+
     techItems.forEach((p) => p.classList.remove("active"));
-    tabs.forEach((b) => b.classList.add("inactive"));
-    btn.classList.remove("inactive");
     btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
     document.getElementById(btn.dataset.target).classList.add("active");
   });
 });
 
-document.querySelectorAll(".dots").forEach((dot) => {
-  const level = Number(dot.dataset.level);
+document.querySelectorAll(".dots").forEach((dots) => {
+  const level = Number(dots.dataset.level);
+  dots.setAttribute("role", "img");
+  dots.setAttribute("aria-label", `${level} out of 5`);
   for (let i = 0; i < 5; i++) {
     const d = document.createElement("i");
-    if (i <= level) d.className = "filled";
-    dot.appendChild(d);
+    if (i < level) d.className = "filled";
+    dots.appendChild(d);
   }
+});
+
+/* Project Carousel */
+const projList = document.getElementById("projectsList");
+const prevBtn = document.getElementById("projPrev");
+const nextBtn = document.getElementById("projNext");
+
+if (projLext && prevBtn && nextBtn) {
+  const cardStep = () => {
+    const card = projList.querySelector(".project-card");
+    const gap = parseFloat(getComputedStyle(projList).columnGap);
+    return card.offsetWidth + gap;
+  };
+
+  prevBtn.addEventListener("click", () =>
+    projList.scrollBy({ left: -cardStep(), behavior: "smooth" }),
+  );
+  nextBtn.addEventListener("click", () =>
+    projList.scrollBy({ left: cardStep(), behavior: "smooth" }),
+  );
+
+  const updateArrows = () => {
+    prevBtn.disabled = projList.scrollLeft <= 1;
+    nextBtn.disabled =
+      projList.scrollLeft + projList.clientWidth >= projList.scrollWidth - 1;
+  };
+  projList.addEventListener("scroll", updateArrows, { passive: true });
+  window.addEventListener("resize", updateArrows);
+  updateArrows();
+}
+
+document.querySelectorAll(".project-card").forEach((card) => {
+  card.addEventListener("click", () => card.classList.toggle("flipped"));
+  card.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      card.classList.toggle("flipped");
+    }
+  });
 });
