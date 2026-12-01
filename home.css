@@ -40,11 +40,11 @@ section {
 .portrait {
   position: absolute;
   top: 50%;
-  right: -18%;
+  right: -14%;
   transform: translateY(-50%);
-  width: 62%;
-  max-width: 28rem;
-  aspect-ratio: 3/4;
+  width: 73%;
+  max-width: 35rem;
+  aspect-ratio: 4/4;
   border-radius: var(--radius-lg);
   overflow: hidden;
   background: #3d5a34;
@@ -54,11 +54,9 @@ section {
 .portrait img {
   width: 100%;
   height: 100%;
-  /*transform: scale(1.1);
-  transform-origin: 310% 150%;
-  display: block;*/
+  transform: scale(1.1);
+  transform-origin: 80% 70%;
   object-fit: cover;
-  object-position: 50% 20%;
 }
 
 .hero-text {
@@ -134,7 +132,13 @@ section {
 .about-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.75rem;
+}
+
+.about-actions a {
+  flex: 1 1 11px;
+  display: flex;
 }
 
 .about-right {
@@ -257,6 +261,18 @@ section {
   .icon img {
     width: 2.5rem;
     height: 2.5rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .about-actions {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .about-actions a {
+    flex-wrap: wrap;
+    text-align: center;
   }
 }
 
