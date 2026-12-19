@@ -3,21 +3,8 @@
     margin: 80px 100px;
 }
 
-.header-right {
-    position: absolute;
-    top: 0;
-    right: 0;
-    z-index: 1;
-    margin-top: 75px;
-    padding: 20px 40px;
-    width: 50%;
-    background-color: #ede8df;
-    border-radius: 30px;
-}
-
 /*Section 1*/
 .about {
-    background-color: #ede8df;
     padding: 30px 150px;
 }
 

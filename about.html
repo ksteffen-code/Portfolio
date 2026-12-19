@@ -17,70 +17,71 @@
   <body></body>
 
   <!--HEADER/NAVIGATION-->
-  <header>
-    <nav>
-      <a href="home.html" class="split"
-        ><img src="images/logo/nav.svg" alt="Logo" class="nav-logo"
+  <header class="hero">
+    <nav class="site-nav" aria-label="Main">
+      <a href="home.html"
+        ><img src="assets/images/logo/nav.svg" alt="Logo"
       /></a>
+      <button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Menu"
+      >
+        <span></span>
+      </button>
       <ul class="nav-links">
-        <li class="nav-right">
-          <a href="experience.html" class="nav-padding">Experience</a>
+        <li>
+          <a href="#skills" class="nav-padding">Experience</a>
         </li>
-        <li class="nav-right">
-          <a href="work.html" class="nav-padding">Work</a>
+        <li>
+          <a href="#projects" class="nav-padding">Projects</a>
         </li>
-        <li class="nav-right">
+        <li>
           <a href="about.html" class="nav-padding">About</a>
         </li>
         <li>
-          <a href="contact.html"><button>Contact Me</button></a>
+          <a href="contact.html" class="btn btn-light">Contact Me</a>
         </li>
       </ul>
     </nav>
-    <div class="header">
-      <div class="header-left">
-        <img src="images/about-header.svg" style="max-width: 100%" />
-      </div>
-      <div class="header-right">
-        <h1>Kaylee Steffen</h1>
-        <p>
-          My name is Kaylee Steffen. I am currently a freshman at Dakota State
-          University studying Computer Information Systems with a focus on
-          Application Development. Currently, I am excited to dive deeper into
-          the world of web development and apply my skills to create websites
-          that can be genuinely useful and accessible to everyone, regarless of
-          their device or ability. <button>Learn More</button>
-        </p>
+
+    <div class="hero-media">
+      <div class="portrait">
+        <img
+          src="assets/images/header/about-header.jpg"
+          alt="Kaylee headshot"
+        />
       </div>
     </div>
-  </header>
 
-  <main>
-    <!-- SECTION 1 - About -->
-    <section class="about">
-      <h2>About Me</h2>
+    <div class="hero-text">
       <p>
         My name is Kaylee Steffen. I am currently a freshman at Dakota State
         University studying Computer Information Systems with a focus on
         Application Development. Currently, I am excited to dive deeper into the
         world of web development and apply my skills to create websites that can
         be genuinely useful and accessible to everyone, regarless of their
-        device or ability. My name is Kaylee Steffen. I am currently a freshman
-        at Dakota State University studying Computer Information Systems with a
-        focus on Application Development. Currently, I am excited to dive deeper
-        into the world of web development and apply my skills to create websites
-        that can be genuinely useful and accessible to everyone, regarless of
-        their device or ability. My name is Kaylee Steffen. I am currently a
-        freshman at Dakota State University studying Computer Information
-        Systems with a focus on Application Development. Currently, I am excited
-        to dive deeper into the world of web development and apply my skills to
-        create websites that can be genuinely useful and accessible to everyone,
-        regarless of their device or ability. My name is Kaylee Steffen. I am
-        currently a freshman at Dakota State University studying Computer
-        Information Systems with a focus on Application Development. Currently,
-        I am excited to dive deeper into the world of web development and apply
-        my skills to create websites that can be genuinely useful and accessible
-        to everyone, regarless of their device or ability.
+        device or ability. <button>Learn More</button>
+      </p>
+      <a href="contact.html" class="btn btn-secondary">
+        Get in Touch
+        <span class="btn-arrow" aria-hidden="true">&rsaquo;&rsaquo;</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1 - About -->
+    <section class="about">
+      <h2>A Little About Me</h2>
+      <p>
+        My name is Kaylee Steffen. I am currently a freshman at Dakota State
+        University studying Computer Information Systems with a focus on
+        Application Development. Currently, I am excited to dive deeper into the
+        world of web development and apply my skills to create websites that can
+        be genuinely useful and accessible to everyone, regarless of their
+        device or ability.
       </p>
     </section>
 
@@ -140,9 +141,37 @@
 
     <!--FOOTER-->
     <footer>
-      <a href="home.html"
-        ><img src="../images/logo/footer.png" alt="Logo" style="width: 20%"
-      /></a>
+      <ul class="footer-links">
+        <li><a href="#skills">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-logo">
+        <a href="home.html"
+          ><img src="assets/images/logo/nav.svg" alt="Kaylee Steffen"
+        /></a>
+      </div>
+      <ul class="social-links">
+        <li>
+          <a
+            href="https://github.com/ksteffen-code"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><img src="assets/images/footer/github.png" alt=""
+          /></a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/kaylee-steffen2435"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><img src="assets/images/footer/linkedin.png" alt=""
+          /></a>
+        </li>
+      </ul>
     </footer>
   </main>
 </html>
