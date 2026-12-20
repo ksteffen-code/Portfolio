@@ -55,7 +55,7 @@ const projList = document.getElementById("projectsList");
 const prevBtn = document.getElementById("projPrev");
 const nextBtn = document.getElementById("projNext");
 
-if (projLext && prevBtn && nextBtn) {
+if (projNext && prevBtn && nextBtn) {
   const cardStep = () => {
     const card = projList.querySelector(".project-card");
     const gap = parseFloat(getComputedStyle(projList).columnGap);
