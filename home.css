@@ -338,10 +338,6 @@
   }
 }
 
-.project-card:hover .project-card-inner {
-  transform: rotateY(180deg);
-}
-
 .project-front,
 .project-back {
   grid-area: 1/ 1;
