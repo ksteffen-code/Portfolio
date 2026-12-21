@@ -44,6 +44,12 @@ img {
   --section-pad: clamp(1.5rem, 5vw, 4rem);
 }
 
+@media (max-width: 3000px) and (min-width: 1800px) {
+    :root {
+        --section-pad: 75px 190px;
+    }
+}
+
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--gold);

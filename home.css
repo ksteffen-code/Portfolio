@@ -477,12 +477,6 @@
   }
 }
 
-@media (max-width: 3000px) and (min-width: 1800px) {
-    :root {
-        --section-pad: 75px 190px;
-    }
-}
-
 /*Responsiveness Phones*/
 @media (max-width: 600px) {
   .about,
