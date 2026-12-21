@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Get in touch with Kaylee Steffen about freelance projects, front-end roles, or collaborations."
+    />
+    <title>Contact | Kaylee Steffen</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ephesis&family=Thasadith:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+    <link href="contact.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+    <script src="contact.js" defer></script>
+  </head>
+  <body>
+    <!--HEADER/NAVIGATION-->
+    <header>
+      <nav class="site-nav" aria-label="Main">
+        <a href="home.html" class="logo"
+          ><img src="assets/images/logo/nav.svg" alt="Kaylee Steffen, home"
+        /></a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Menu"
+        >
+          <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="projects.html" class="nav-padding">Projects</a></li>
+          <li><a href="about.html" class="nav-padding">About</a></li>
+          <li>
+            <a href="contact.html" class="btn btn-light" aria-current="page"
+              >Contact Me</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="page-hero">
+        <div class="page-hero-text">
+          <h1>Get in Touch</h1>
+          <p>
+            I would love to hear from you! Whether you have a question, a
+            project idea, or just want to say hello, feel free to reach out.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact" id="contact">
+        <div class="contact-card">
+          <div class="progress">
+            <p class="progress-label" id="stepLabel">Step 1 of 2</p>
+            <div class="progress-bars" aria-hidden="true">
+              <span class="filled"></span><span></span>
+            </div>
+          </div>
+
+          <form
+            id="contactForm"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="post"
+            novalidate
+          >
+            <!-- Step 1 -->
+            <fieldset class="tab" data-step="info">
+              <legend>Your information</legend>
+              <div class="field">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="John Doe"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="johndoe@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="inquiry-type">Inquiry type</label>
+                <select id="inquiry-type" name="inquiry-type" required>
+                  <option value="" disabled selected>
+                    Select an inquiry type
+                  </option>
+                  <option value="project">Freelance Project</option>
+                  <option value="full-time">Full-Time Frontend Role</option>
+                  <option value="question">
+                    General Question / Collaboration
+                  </option>
+                </select>
+              </div>
+            </fieldset>
+
+            <!-- Step 2: general question -->
+            <fieldset class="tab" data-step="question" hidden disabled>
+              <legend>General question or collaboration</legend>
+              <div class="field">
+                <label for="general-message">Your message</label>
+                <textarea
+                  id="general-message"
+                  name="general-message"
+                  placeholder="Ask a question or pitch a collaboration idea..."
+                  required
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <!-- Step 2: freelance project -->
+            <fieldset class="tab" data-step="project" hidden disabled>
+              <legend>Freelance project</legend>
+              <div class="field">
+                <label for="project-type">Project type</label>
+                <select id="project-type" name="project-type" required>
+                  <!-- keep your existing options -->
+                </select>
+              </div>
+              <div class="field">
+                <label for="budget">Estimated budget</label>
+                <select id="budget" name="budget" required>
+                  <!-- keep your existing options -->
+                </select>
+              </div>
+              <div class="field">
+                <label for="current-website">Current website (optional)</label>
+                <input
+                  type="text"
+                  inputmode="url"
+                  id="current-website"
+                  name="current-website"
+                  placeholder="yourcurrentsite.com"
+                />
+              </div>
+              <div class="field">
+                <label for="project-details">Project details</label>
+                <textarea
+                  id="project-details"
+                  name="project-details"
+                  placeholder="Share your goals, timeline, and whether designs (like Figma) are ready."
+                  required
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <!-- Step 2: full-time role -->
+            <fieldset class="tab" data-step="full-time" hidden disabled>
+              <legend>Full-time front-end role</legend>
+              <div class="field">
+                <label for="company-name">Company name</label>
+                <input
+                  type="text"
+                  id="company-name"
+                  name="company-name"
+                  placeholder="Acme Corp"
+                  autocomplete="organization"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="role-link"
+                  >Job description or company URL (optional)</label
+                >
+                <input
+                  type="text"
+                  inputmode="url"
+                  id="role-link"
+                  name="role-link"
+                  placeholder="company.com"
+                />
+              </div>
+              <div class="field">
+                <label for="role-details">Role details</label>
+                <textarea
+                  id="role-details"
+                  name="role-details"
+                  placeholder="Tell me about the team, tech stack, and work setup (remote, hybrid, or on-site)."
+                  required
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <p class="form-status" id="formStatus" role="alert"></p>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-outline" id="prevBtn" hidden>
+                Previous
+              </button>
+              <button type="button" class="btn btn-dark" id="nextBtn">
+                Next
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Confirmation popup -->
+      <div class="confirmation-popup">
+        <div
+          class="popuptext"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="conf-title"
+        >
+          <button type="button" class="close-btn" aria-label="Close">
+            &times;
+          </button>
+          <p id="conf-title">Thank you for reaching out!</p>
+          <p>I'll get back to you within 1–2 business days.</p>
+          <p class="signature">~ Kaylee</p>
+          <img src="assets/images/about/profile.png" class="popup-img" alt="" />
+        </div>
+      </div>
+    </main>
+    <footer>
+      <ul class="footer-links">
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-logo">
+        <a href="home.html"
+          ><img src="assets/images/logo/nav.svg" alt="Kaylee Steffen"
+        /></a>
+      </div>
+      <ul class="social-links">
+        <li>
+          <a
+            href="https://github.com/ksteffen-code"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><img src="assets/images/footer/github.png" alt=""
+          /></a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/kaylee-steffen2435"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><img src="assets/images/footer/linkedin.png" alt=""
+          /></a>
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,227 @@
+html.no-scroll,
+body.no-scroll {
+  overflow: hidden;
+}
+
+.site-nav a[aria-current="page"]:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.btn-light[aria-current="page"] {
+  background-color: var(--taupe);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.page-hero {
+    padding: 75px 100px 0;
+}
+
+.page-hero-text {
+    text-align: center;
+}
+
+
+.contact {
+  padding: var(--section-pad);
+}
+
+.contact-card {
+  max-width: 48rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background-color: var(--sage);
+  border-radius: var(--radius-lg);
+}
+
+/* Progress */
+.progress {
+  margin-bottom: 1.75rem;
+}
+.progress-label {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+.progress-bars {
+  display: flex;
+  gap: 0.5rem;
+}
+.progress-bars span {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--ivory);
+}
+.progress-bars span.filled {
+  background-color: var(--forest);
+}
+
+/* Panels */
+.tab {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.tab legend {
+  padding: 0;
+  margin-bottom: 1.25rem;
+  font-family: "Thasadith", sans-serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+/* Fields */
+.field {
+  margin-bottom: 1.25rem;
+}
+.field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  font-size: 1.05rem; /* 16px+ stops iOS zooming in on focus */
+  color: var(--forest);
+  background-color: var(--ivory);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-md);
+}
+.field textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+.field ::placeholder {
+  color: rgb(53 74 61 / 0.65);
+}
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+  border-color: var(--forest);
+}
+.field [aria-invalid="true"] {
+  border-color: #b3261e;
+}
+.field-error,
+.form-status {
+  margin: 0.4rem 0 0;
+  font-size: 1rem;
+  color: #8c1d18;
+}
+
+/* Buttons */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.form-actions #nextBtn {
+  margin-left: auto;
+}
+.form-actions .btn[disabled] {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+@media (max-width: 480px) {
+  .form-actions .btn {
+    flex: 1 1 0;
+  }
+  .form-actions #nextBtn {
+    margin-left: 0;
+  }
+}
+
+/* Confirmation popup */
+.confirmation-popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background: rgb(53 74 61 / 0.6);
+}
+.confirmation-popup.show {
+  display: flex;
+}
+
+.popuptext {
+  position: relative;
+  width: 100%;
+  max-width: 26rem;
+  padding: 3rem 2rem 2.5rem;
+  background-color: var(--ivory);
+  color: var(--forest);
+  text-align: center;
+  border-radius: var(--radius-lg);
+  animation: popupFadeIn 0.25s ease both;
+}
+.popuptext p {
+  margin: 0 0 1rem;
+  font-size: clamp(1.15rem, 4vw, 1.4rem);
+}
+.popuptext .signature {
+  margin: 1.5rem 0 0;
+  font-family: "Ephesis", cursive;
+  font-size: 2rem;
+}
+
+.popup-img {
+  position: absolute;
+  right: -3rem;
+  bottom: -2rem;
+  width: 9rem;
+  height: auto;
+  pointer-events: none;
+}
+@media (max-width: 520px) {
+  .popup-img {
+    display: none;
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.9rem;
+  padding: 0.25rem 0.5rem;
+  background: transparent;
+  border: none;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: inherit;
+  cursor: pointer;
+}
+.close-btn:hover {
+  opacity: 0.6;
+}
+
+@keyframes popupFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popuptext {
+    animation: none;
+  }
+}
