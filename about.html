@@ -49,9 +49,24 @@
         </ul>
       </nav>
 
-      <div class="header-info">
-        <!--<img src="assets/images/header/header-about.jpg" alt="Kaylee Steffen" class="header-image" loading="lazy" />-->
-        <h1>Learn About Me</h1>
+      <div class="page-hero">
+        <div class="page-hero-text">
+          <h1>Learn About Me</h1>
+          <p>
+            Front-end developer and lifelong learner who loves building
+            accessible websites.
+          </p>
+          <div class="page-hero-actions">
+            <a href="#projects" class="btn btn-light">My Projects</a>
+            <a href="contact.html" class="btn btn-light">Get in Touch</a>
+          </div>
+        </div>
+        <div class="page-hero-photo">
+          <img
+            src="assets/images/header/header-about.jpg"
+            alt="Kaylee sitting on metal fire escape steps."
+          />
+        </div>
       </div>
     </header>
 
@@ -70,11 +85,6 @@
             apply my skills to create websites that can be genuinely useful and
             accessible to everyone, regarless of their device or ability.
           </p>
-
-          <div class="about-actions">
-            <a href="about.html" class="btn btn-outline">My Projects</a>
-            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
-          </div>
         </div>
 
         <div class="about-right">
@@ -142,31 +152,27 @@
       </section>
 
       <!--My Journey-->
+
       <section class="my-journey">
         <p class="section-label">// My Journey</p>
 
-        <!--Education-->
-        <h2>Education</h2>
-        <div class="education">
-          <div class="education-header">
-            <div class="education-place">
-              <h3>Dakota State University</h3>
-              <p>Madison, SD</p>
+        <div class="journey-group">
+          <h2>Education</h2>
+          <div class="event">
+            <div class="event-header">
+              <div class="event-name">
+                <h3>Dakota State University</h3>
+                <p>Madison, SD</p>
+              </div>
+              <p class="event-date">Expected graduation: May 2028</p>
             </div>
-            <div class="grad-date">
-              <p>Expected graduation: May 2028</p>
-            </div>
-          </div>
-          <div class="education-info">
-            <p>
-              I am currently pursuing my Bachelor's degree in Computer
-              Information Systems: Application Development and a minor in Web
-              Development at Dakota State University in Madison, SD.
-              Additionally, I am pursing a certificate in Object Oriented
-              Programming.
-            </p>
-
-            <div class="coursework">
+            <div class="event-body">
+              <p>
+                I am currently pursuing my Bachelor's degree in Computer
+                Information Systems: Application Development and a minor in Web
+                Development. Additionally, I am working towards a certificate in
+                Object-Oriented Programming.
+              </p>
               <p>Relevant coursework includes:</p>
               <ul>
                 <li>Object Oriented Design</li>
@@ -179,33 +185,36 @@
           </div>
         </div>
 
-        <!--Work Experience-->
-        <h2>Experience</h2>
-        <p class="journey-intro">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor.
-        </p>
-        <div class="event">
-          <div class="event-header">
-            <div class="event-name">
-              <h3>Web Content Assistant</h3>
-              <p>Dakota State University</p>
+        <div class="journey-group">
+          <h2>Experience</h2>
+          <div class="event">
+            <div class="event-header">
+              <div class="event-name">
+                <h3>Web Content Assistant</h3>
+                <p>Dakota State University</p>
+              </div>
+              <p class="event-date">2025 – Present</p>
             </div>
-            <p class="event-date">2025 – Present</p>
+            <div class="event-body">
+              <p class="event-tools">
+                Cascade MS | Microsoft Office | Adobe Acrobat
+              </p>
+              <ul>
+                <li>
+                  Realigned web content for the school website maintaining
+                  consistency in branding and messaging strategies.
+                </li>
+                <li>
+                  Remediating PDF documents for accessibility and compliance.
+                </li>
+                <li>Ensure timely completion of all assigned tasks.</li>
+              </ul>
+              <p>
+                Recognized as Dakota State University student employee of the
+                month in December 2026.
+              </p>
+            </div>
           </div>
-          <p>Cascade MS | Microsoft Office | Adobe Acrobat</p>
-          <ul class="event-info">
-            <li>
-              Realigned web content for the school website maintaining
-              consistency in branding and messaging strategies.
-            </li>
-            <li>Remediating PDF documents for accessibility and compliance.</li>
-            <li>Ensure timely completion of all assigned tasks.</li>
-          </ul>
-          <p>
-            Recognized as Dakota State University student employee of the month
-            in December 2026.
-          </p>
         </div>
       </section>
 
@@ -365,21 +374,29 @@
 
       <!-- SECTION 3 - Projects -->
       <section class="projects" id="projects">
+        <p class="section-label">// Projects</p>
         <div class="banner">
-          <div>
-            <p class="section-label">// Projects</p>
-            <h2>Recent Projects</h2>
-          </div>
+          <h2>Recent Projects</h2>
           <a href="projects.html" class="btn btn-outline">Explore All &rarr;</a>
         </div>
 
         <div class="work">
           <div class="work-info">
             <h3>Personal Library Tracker</h3>
-            <p>[Short description]</p>
-            <a href="projects/library-tracker.html" class="btn btn-outline"
-              >Explore</a
-            >
+            <p>
+              Object oriented design final course project featuring a Windows
+              Forms application that is a simple way to keep track of the books
+              I own, am reading, or want to read next.
+            </p>
+            <ul class="work-tags">
+              <li>C#</li>
+              <li>Windows Forms</li>
+            </ul>
+            <div class="link">
+              <a href="projects/library-tracker.html" class="btn btn-outline"
+                >Explore</a
+              >
+            </div>
           </div>
           <div class="work-image">
             <img
@@ -392,8 +409,18 @@
         <div class="work">
           <div class="work-info">
             <h3>Booked</h3>
-            <p>[Short description]</p>
-            <a href="projects/booked.html" class="btn btn-outline">Explore</a>
+            <p>
+              A blog style website built with HTML, CSS, and JavaScript,
+              designed to make finding your next read easy.
+            </p>
+            <ul class="work-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="link">
+              <a href="projects/booked.html" class="btn btn-outline">Explore</a>
+            </div>
           </div>
           <div class="work-image">
             <img
@@ -430,6 +457,30 @@
             />
           </div>
         </div>-->
+      </section>
+
+      <!--Call to Action-->
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="cta-card">
+          <div class="cta-text">
+            <h2 id="cta-title">Let's build something together</h2>
+            <p>
+              I'm looking for opportunities to grow as a front-end developer. If
+              you have a project, an internship, or just want to say hi, I'd
+              love to hear from you.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-light">Get in Touch</a>
+            <a
+              href="assets/Kaylee-Steffen-Resume.pdf"
+              class="btn btn-plain"
+              download
+            >
+              Download Resume
+            </a>
+          </div>
+        </div>
       </section>
 
       <!--FOOTER-->
