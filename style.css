@@ -16,6 +16,9 @@ body {
 
 body {
   background-color: var(--ivory);
+  color: var(--forest);
+  line-height: 1.6;
+  font-weight: 400;
   font-family: "Noah Text", "Thasadith", sans-serif;
 }
 
@@ -41,10 +44,24 @@ img {
   --section-pad: clamp(1.5rem, 5vw, 4rem);
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
 /* Typography */
 @font-face {
   font-family: "Noah Text";
   src: url("assets/font/Noah Text Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noah Text";
+  src: url("assets/font/noah-regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -65,36 +82,35 @@ h5 {
 }
 
 h2 {
-  font-size: 1.5rem;
-  line-height: 1.2;
-}
-
-h3 {
-  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-size: clamp(2.1rem, 5vw, 3.25rem);
   line-height: 1.1;
   margin: 1rem 0;
 }
 
-h4 {
+h3 {
   font-size: 1.23rem;
   line-height: 1.2;
+  margin-bottom: 1rem;
 }
 
-h5 {
+h4 {
   font-size: 1.5rem;
   line-height: 1.2rem;
 }
-
 p,
 ul,
 button,
 .btn {
-  font-family:
-    "Noah Text",
-    "Thasadith" sans-serif;
+  font-family: "Noah Text", "Thasadith", sans-serif;
   font-weight: 400;
   font-style: normal;
   font-size: 1.25rem;
+}
+
+.project-info p,
+.status,
+.tech-item p {
+  font-weight: 400;
 }
 
 /* Buttons */
@@ -179,6 +195,14 @@ section {
   margin: 0;
 }
 
+.about-left p.section-label,
+.tech-left p.section-label,
+.projects p.section-label {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
 .section-label::after {
   content: "";
   flex: 1;
@@ -189,7 +213,7 @@ section {
 
 /* Nav */
 nav {
-    background-color: var(--forest);
+  background-color: var(--forest);
 }
 
 .site-nav {
@@ -203,7 +227,7 @@ nav {
   color: var(--ivory);
 }
 
-.site-nave .logo img {
+.site-nav .logo img {
   height: 4rem;
   width: auto;
 }
@@ -289,17 +313,22 @@ nav {
     display: none;
     position: absolute;
     top: 100%;
-    left: 0;
     right: 0;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: flex-end;
     gap: 0.25rem;
     padding: 1rem 1.5rem 2rem;
-    background-color: var(--moss);
+    background-color: var(--forest);
   }
 
   .site-nav ul.open {
     display: flex;
+    background-color: #354a3d90;
+  }
+
+  .btn-light {
+    background-color: transparent;
+    color: var(--ivory);
   }
 }
 
@@ -348,7 +377,6 @@ footer ul {
   display: flex;
   gap: 10px;
   justify-content: center;
-  padding-left: 60px;
 }
 
 .social-links img {
@@ -357,7 +385,7 @@ footer ul {
   object-fit: contain;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 500px) {
   footer {
     grid-template-columns: 1fr;
     text-align: center;

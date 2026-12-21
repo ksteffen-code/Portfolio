@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Kaylee Steffen - front-end developer" />
     <link
       rel="icon"
@@ -25,7 +25,7 @@
     <header class="hero">
       <nav class="site-nav" aria-label="Main">
         <a href="home.html"
-          ><img src="assets/images/logo/nav.svg" alt="Logo"
+          ><img src="assets/images/logo/nav.svg" alt="Logo" class="logo"
         /></a>
         <button
           class="menu-toggle"
@@ -35,7 +35,7 @@
         >
           <span></span>
         </button>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li>
             <a href="#projects" class="nav-padding">Projects</a>
           </li>
@@ -77,9 +77,9 @@
     <main id="main">
       <section class="about" id="about">
         <div class="about-left">
-          <h2 class="section-label">// About Me</h2>
-          <h3>Hi, I'm Kaylee</h3>
-          <h4>Front-End Developer / Lifelong Learner</h4>
+          <p class="section-label">// About Me</p>
+          <h2>Hi, I'm Kaylee</h2>
+          <h3>Front-End Developer / Lifelong Learner</h3>
           <p>
             My name is Kaylee Steffen. I am currently a junior at Dakota State
             University studying Computer Information Systems with a focus on
@@ -88,7 +88,21 @@
             apply my skills to create websites that can be genuinely useful and
             accessible to everyone, regarless of their device or ability.
           </p>
-          <!--<p>
+          <div class="about-actions">
+            <a href="about.html" class="btn btn-outline">Learn More</a>
+            <a href="#work" class="btn btn-outline">My Projects</a>
+          </div>
+        </div>
+        <div class="about-right">
+          <img
+            src="assets/images/about/profile2.jpg"
+            alt=""
+            class="about-photo"
+            loading="lazy"
+          />
+        </div>
+
+        <!--<p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor. sed do eiusmod tempor. Lorem ipsum dolor sit amet,
             consectetur adipiscing elit, sed do eiusmod tempor. Lorem ipsum
@@ -96,24 +110,18 @@
             sed do eiusmod tempor. Lorem ipsum dolor sit amet, consectetur
             adipiscing elit, sed do eiusmod tempor.
           </p>-->
-          </p>
-          <div class="about-actions">
-            <a href="about.html" class="btn btn-outline">Learn More</a>
-            <a href="#work" class="btn btn-outline">My Projects</a>
-          </div>
-        </div>
-
       </section>
 
       <section class="tech-stack" id="skills">
         <div class="tech-left">
-          <h2 class="section-label">// My Skills</h2>
-          <h3>Tech Stack</h3>
+          <p class="section-label">// My Skills</p>
+          <h2>Tech Stack</h2>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor. sed do eiusmod tempor. Lorem ipsum dolor sit amet,
             consectetur adipiscing elit, sed do eiusmod tempor. sed do eiusmod
-            tempor.
+            tempor. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+            do eiusmod tempor. sed do eiusmod tempor.
           </p>
         </div>
         <div class="tech-right">
@@ -123,13 +131,10 @@
               role="tab"
               id="tab-t1"
               aria-selected="true"
-              area-controls="t1"
+              aria-controls="t1"
               data-target="t1"
             >
-              <img
-                src="assets/images/tech/frontend.svg"
-                alt="Front-End"
-              />Front-End
+              <img src="assets/images/tech/frontend.svg" alt="" />Front-End
             </button>
             <button
               role="tab"
@@ -138,10 +143,7 @@
               aria-controls="t2"
               data-target="t2"
             >
-              <img
-                src="assets/images/tech/backend.svg"
-                alt="Back-End"
-              />Back-End
+              <img src="assets/images/tech/backend.svg" alt="" />Back-End
             </button>
             <button
               role="tab"
@@ -150,10 +152,7 @@
               aria-controls="t3"
               data-target="t3"
             >
-              <img
-                src="assets/images/tech/tools.svg"
-                alt="Tools & Workflow"
-              />Tools & Workflow
+              <img src="assets/images/tech/tools.svg" alt="" />Tools & Workflow
             </button>
           </div>
 
@@ -261,8 +260,8 @@
       <!--Projects Section-->
       <section class="projects" id="projects">
         <div class="projects-header">
-          <h2 class="section-label">// Featured Projects</h2>
-          <h3>Recent Work</h3>
+          <p class="section-label">// Featured Projects</p>
+          <h2>Recent Work</h2>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing
@@ -277,147 +276,143 @@
         <div class="carousel">
           <div class="carousel-controls">
             <button
-              class="carousel-btn"
+              class="carousel-btn arrow-left"
               id="projPrev"
               aria-label="Previous projects"
             >
               &#8249;
             </button>
-            <button
-              class="carousel-btn"
-              id="projNext"
-              aria-label="Next projects"
-            >
-              &#8250;
-            </button>
-          </div>
 
-          <div class="projects-list" id="projectsList">
-            <a href="projects/booked.html" tabindex="0" class="project-card">
-              <div class="project-card-inner">
-                <div class="project-front">
-                  <img
-                    src="assets/images/project-profile/booked.png"
-                    alt=""
-                    class="project-thumbnail"
-                    loading="lazy"
-                  />
-                  <div class="project-info">
-                    <h4>Booked</h4>
-                    <p>Project description goes here.</p>
-                    <div class="tech-used">
-                      <img src="assets/images/tech/html.png" alt="HTML" />
-                      <img src="assets/images/tech/css.png" alt="CSS" />
-                      <img
-                        src="assets/images/tech/javascript.png"
-                        alt="JavaScript"
-                      />
+            <div class="projects-list" id="projectsList">
+              <a href="projects/booked.html" class="project-card">
+                <div class="project-card-inner">
+                  <div class="project-front">
+                    <img
+                      src="assets/images/project-profile/booked.png"
+                      alt=""
+                      class="project-thumbnail"
+                      loading="lazy"
+                    />
+                    <div class="project-info">
+                      <h3>Booked</h3>
+                      <p>Project description goes here.</p>
+                      <div class="tech-used">
+                        <img src="assets/images/tech/html.png" alt="HTML" />
+                        <img src="assets/images/tech/css.png" alt="CSS" />
+                        <img
+                          src="assets/images/tech/javascript.png"
+                          alt="JavaScript"
+                        />
+                      </div>
+
+                      <p class="status in-progress">
+                        <span class="dot"></span>In Progress
+                      </p>
                     </div>
-
-                    <p class="status in-progress">
-                      <span class="dot"></span>In Progress
-                    </p>
+                  </div>
+                  <div class="project-back">
+                    <p>Additional project details go here.</p>
                   </div>
                 </div>
-                <div class="project-back">
-                  <p>Additional project details go here.</p>
-                </div>
-              </div>
-            </a>
+              </a>
 
-            <a href="projects/brooke-realty.html" tabindex="0" class="project-card">
-              <div class="project-card-inner">
-                <div class="project-front">
-                  <img
-                    src="assets/images/project-profile/brooke-realty.png"
-                    alt=""
-                    class="project-thumbnail"
-                    loading="lazy"
-                  />
-                  <div class="project-info">
-                    <h4>Brooke Vogl Realty</h4>
-                    <p>Project description goes here.</p>
-                    <div class="tech-used">
-                      <img src="assets/images/tech/html.png" alt="HTML" />
-                      <img src="assets/images/tech/css.png" alt="CSS" />
-                      <img
-                        src="assets/images/tech/javascript.png"
-                        alt="JavaScript"
-                      />
+              <a
+                href="projects/brooke-realty.html"
+                tabindex="0"
+                class="project-card"
+              >
+                <div class="project-card-inner">
+                  <div class="project-front">
+                    <img
+                      src="assets/images/project-profile/brooke-realty.png"
+                      alt=""
+                      class="project-thumbnail"
+                      loading="lazy"
+                    />
+                    <div class="project-info">
+                      <h3>Brooke Vogl Realty</h3>
+                      <p>Project description goes here.</p>
+                      <div class="tech-used">
+                        <img src="assets/images/tech/html.png" alt="HTML" />
+                        <img src="assets/images/tech/css.png" alt="CSS" />
+                        <img
+                          src="assets/images/tech/javascript.png"
+                          alt="JavaScript"
+                        />
+                      </div>
+                      <p class="status in-progress">
+                        <span class="dot"></span>In Progress
+                      </p>
                     </div>
-                    <p class="status in-progress">
-                      <span class="dot"></span>In Progress
-                    </p>
+                  </div>
+                  <div class="project-back">
+                    <p>Additional project details go here.</p>
                   </div>
                 </div>
-                <div class="project-back">
-                  <p>Additional project details go here.</p>
-                </div>
-              </div>
-            </a>
+              </a>
 
-            <a href="projects/travel-europe.html" tabindex="0" class="project-card">
-              <div class="project-card-inner">
-                <div class="project-front">
-                  <img
-                    src="assets/images/project-profile/travel-europe.png"
-                    alt=""
-                    class="project-thumbnail"
-                    loading="lazy"
-                  />
-                  <div class="project-info">
-                    <h4>Travel Europe</h4>
-                    <p>Project description goes here.</p>
-                    <div class="tech-used">
-                      <img src="assets/images/tech/html.png" alt="HTML" />
-                      <img src="assets/images/tech/css.png" alt="CSS" />
-                      <img
-                        src="assets/images/tech/javascript.png"
-                        alt="JavaScript"
-                      />
+              <a href="projects/travel-europe.html" class="project-card">
+                <div class="project-card-inner">
+                  <div class="project-front">
+                    <img
+                      src="assets/images/project-profile/travel-europe.png"
+                      alt=""
+                      class="project-thumbnail"
+                      loading="lazy"
+                    />
+                    <div class="project-info">
+                      <h3>Travel Europe</h3>
+                      <p>Project description goes here.</p>
+                      <div class="tech-used">
+                        <img src="assets/images/tech/html.png" alt="HTML" />
+                        <img src="assets/images/tech/css.png" alt="CSS" />
+                        <img
+                          src="assets/images/tech/javascript.png"
+                          alt="JavaScript"
+                        />
+                      </div>
+                      <p class="status coming-soon">
+                        <span class="dot"></span>Coming Soon
+                      </p>
                     </div>
-                    <p class="status coming-soon">
-                      <span class="dot"></span>Coming Soon
-                    </p>
+                  </div>
+                  <div class="project-back">
+                    <p>Additional project details go here.</p>
                   </div>
                 </div>
-                <div class="project-back">
-                  <p>Additional project details go here.</p>
-                </div>
-              </div>
-            </a>
+              </a>
 
-            <a href="projects/library-tracker.html" tabindex="0" class="project-card">
-              <div class="project-card-inner">
-                <div class="project-front">
-                  <img
-                    src="assets/images/project-profile/library-tracker.jpg"
-                    alt=""
-                    class="project-thumbnail"
-                    loading="lazy"
-                  />
-                  <div class="project-info">
-                    <h4>Personal Library Tracker</h4>
-                    <p>Project description goes here.</p>
-                    <div class="tech-used">
-                      <img src="assets/images/tech/html.png" alt="HTML" />
-                      <img src="assets/images/tech/css.png" alt="CSS" />
-                      <img
-                        src="assets/images/tech/javascript.png"
-                        alt="JavaScript"
-                      />
+              <a href="projects/library-tracker.html" class="project-card">
+                <div class="project-card-inner">
+                  <div class="project-front">
+                    <img
+                      src="assets/images/project-profile/library-tracker.jpg"
+                      alt=""
+                      class="project-thumbnail"
+                      loading="lazy"
+                    />
+                    <div class="project-info">
+                      <h3>Personal Library Tracker</h3>
+                      <p>Project description goes here.</p>
+                      <div class="tech-used">
+                        <img src="assets/images/tech/html.png" alt="HTML" />
+                        <img src="assets/images/tech/css.png" alt="CSS" />
+                        <img
+                          src="assets/images/tech/javascript.png"
+                          alt="JavaScript"
+                        />
+                      </div>
+                      <p class="status coming-soon">
+                        <span class="dot"></span>Coming Soon
+                      </p>
                     </div>
-                    <p class="status coming-soon">
-                      <span class="dot"></span>Coming Soon
-                    </p>
+                  </div>
+                  <div class="project-back">
+                    <p>Additional project details go here.</p>
                   </div>
                 </div>
-                <div class="project-back">
-                  <p>Additional project details go here.</p>
-                </div>
-              </div>
-            </a>
-            <!--<div class="project-card">
+              </a>
+              <!--<div class="project-card">
             <img src="assets/images/project-profile/project5.jpg" alt="Project 5" />
             <h4>Project 5</h4>
             <div class="tech-used">
@@ -428,6 +423,14 @@
             <span></span><p>Coming Soon</p>
             <p>Project description goes here.</p>
           </div>-->
+            </div>
+            <button
+              class="carousel-btn arrow-right"
+              id="projNext"
+              aria-label="Next projects"
+            >
+              &#8250;
+            </button>
           </div>
         </div>
       </section>

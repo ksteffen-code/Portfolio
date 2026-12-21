@@ -21,6 +21,29 @@ if (menuToggle && navLinks) {
   });
 }
 
+let openedAtY = 0;
+
+menuToggle.addEventListener("click", () => {
+  openedAtY = window.scrollY;
+});
+
+window.addEventListener(
+  "scroll",
+  () => {
+    if (menuToggle.getAttribute("aria-expanded") !== "true") return;
+    if (Math.abs(window.scrollY - openedAtY) > 40) setMenu(false);
+  },
+  { passive: true },
+);
+
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".site-nav")) setMenu(false);
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 800) setMenu(false);
+});
+
 /*Tech Stack Tabs*/
 const tabs = document.querySelectorAll(".filters button");
 const techItems = document.querySelectorAll(".tech-items");
@@ -55,7 +78,7 @@ const projList = document.getElementById("projectsList");
 const prevBtn = document.getElementById("projPrev");
 const nextBtn = document.getElementById("projNext");
 
-if (projNext && prevBtn && nextBtn) {
+if (projList && prevBtn && nextBtn) {
   const cardStep = () => {
     const card = projList.querySelector(".project-card");
     const gap = parseFloat(getComputedStyle(projList).columnGap);
@@ -78,13 +101,3 @@ if (projNext && prevBtn && nextBtn) {
   window.addEventListener("resize", updateArrows);
   updateArrows();
 }
-
-document.querySelectorAll(".project-card").forEach((card) => {
-  card.addEventListener("click", () => card.classList.toggle("flipped"));
-  card.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" || e.key === " ") {
-      e.preventDefault();
-      card.classList.toggle("flipped");
-    }
-  });
-});
