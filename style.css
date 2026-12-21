@@ -332,7 +332,7 @@ nav {
     background-color: #354a3d90;
   }
 
-  .btn-light {
+  nav .btn-light {
     background-color: transparent;
     color: var(--ivory);
   }
