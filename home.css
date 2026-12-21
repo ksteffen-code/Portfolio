@@ -151,7 +151,7 @@
 }
 
 .about-photo {
-  width: 100%;
+  width: 80%;
   max-width: 35rem;
   height: auto;
   border-radius: var(--radius-lg);
