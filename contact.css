@@ -8,6 +8,11 @@ body.no-scroll {
   text-underline-offset: 0.35em;
 }
 
+.footer-links a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
 .btn-light[aria-current="page"] {
   background-color: var(--taupe);
 }
