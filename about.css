@@ -1,4 +1,5 @@
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current="page"],
+.footer-links a[aria-current="page"] {
   text-decoration: underline;
   text-underline-offset: 0.35em;
 }
