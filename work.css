@@ -1,3 +1,170 @@
 /*Header */
+.page-hero {
+  padding: 75px 100px 0;
+  text-align: center;
+}
+
+.site-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.footer-links a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
 
 /*My Projects */
+/*Projects Section*/
+.projects {
+  padding: var(--section-pad);
+}
+
+.projects p.section-label {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.banner h2 {
+  margin: 0.5rem 0;
+}
+
+.banner > div {
+  flex: 1 1 18rem;
+}
+
+.work {
+  display: grid;
+  background-color: var(--sage);
+  border-radius: var(--radius-lg);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: 45px 80px;
+  margin-bottom: 1.5rem;
+}
+
+.work-info h3 {
+  font-size: 1.75rem;
+  margin: 0 0 0.75rem;
+}
+
+.work-info p {
+  margin: 0 0 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.work-image {
+  display: grid;
+  place-items: flex-end;
+  float: none;
+}
+
+.work-image img {
+  width: 90%;
+  height: auto;
+  margin-block: -5%;
+  border-radius: 0;
+}
+
+.work-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.work-info p {
+  margin: 0 0 1.25rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 45ch;
+}
+
+.work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.work-tags li {
+  padding: 0.25rem 0.8rem;
+  background-color: var(--ivory);
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.status .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #999;
+}
+
+.status.in-progress .dot {
+  background-color: #ffcc00;
+}
+
+.status.completed .dot {
+  background-color: #00cc00;
+}
+
+.status.coming-soon .dot {
+  background-color: #ff6600;
+}
+
+@media (max-width: 1200px) {
+  .work-image {
+    place-items: center;
+  }
+
+  .work-image img {
+    width: 100%;
+    display: flex;
+  }
+}
+
+@media (max-width: 800px) {
+  .work {
+    grid-template-columns: 1fr;
+  }
+
+  .work-info .link {
+    display: flex;
+    justify-content: center;
+  }
+
+  .work-image {
+    order: -1;
+  }
+
+  .work-image img {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .work {
+    padding: 40px;
+  }
+}
