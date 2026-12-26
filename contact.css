@@ -22,11 +22,11 @@ body.no-scroll {
 }
 
 .page-hero {
-    padding: 75px 100px 0;
+  padding: 75px 100px 0;
 }
 
 .page-hero-text {
-    text-align: center;
+  text-align: center;
 }
 
 @media (max-width: 600px) {
@@ -150,6 +150,10 @@ body.no-scroll {
 }
 
 @media (max-width: 480px) {
+  .form-actions {
+    flex-direction: column;
+  }
+  
   .form-actions .btn {
     flex: 1 1 0;
   }
