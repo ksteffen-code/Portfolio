@@ -45,9 +45,9 @@ img {
 }
 
 @media (max-width: 3000px) and (min-width: 1800px) {
-    :root {
-        --section-pad: 75px 190px;
-    }
+  :root {
+    --section-pad: 75px 190px;
+  }
 }
 
 a:focus-visible,
@@ -311,8 +311,10 @@ nav {
 }
 
 @media (max-width: 800px) {
-  .menu-toggle {
+  .menu-toggle,
+  .logo {
     display: block;
+    z-index: 10;
   }
 
   .site-nav ul {
@@ -328,14 +330,42 @@ nav {
   }
 
   .site-nav ul.open {
+    height: 100%;
+    width: 50%;
+    position: fixed;
     display: flex;
-    background-color: #354a3d90;
+    z-index: 1;
+    right: 0;
+    top: 0;
+    background-color: var(--forest);
+    overflow-x: hidden;
+    transition: 0.5s;
+  }
+
+  .site-nav .nav-links.open li {
+    position: relative;
+    top: 15%;
+    width: 100%;
+    text-align: right;
+  }
+
+  .site-nav .nav-links.open li a {
+    color: var(--ivory);
+    display: block;
+    transition: 0.3s;
   }
 
   nav .btn-light {
     background-color: transparent;
     color: var(--ivory);
+    text-align: right;
   }
+}
+
+@media (max-width: 500px) {
+    .site-nav ul.open {
+        width: 100%;
+    }
 }
 
 /* Main */
