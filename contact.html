@@ -130,13 +130,32 @@
               <div class="field">
                 <label for="project-type">Project type</label>
                 <select id="project-type" name="project-type" required>
-                  <!-- keep your existing options -->
+                  <option value="" disabled selected>
+                    Select a project type
+                  </option>
+                  <option value="new-website">
+                    New Website (Design & Development)
+                  </option>
+                  <option value="website-redesign">
+                    Website Redesign / Rebuild
+                  </option>
+                  <option value="web-app">
+                    Web Application / Custom Feature
+                  </option>
+                  <option value="bug-fixes">
+                    Bug Fixes / Performance Optimization
+                  </option>
+                  <option value="full-time">Full-Time / Contract Role</option>
                 </select>
               </div>
               <div class="field">
                 <label for="budget">Estimated budget</label>
                 <select id="budget" name="budget" required>
-                  <!-- keep your existing options -->
+                  <option value="" disabled selected>Select a budget</option>
+                  <option value="under-1k">Under $1,000</option>
+                  <option value="1k-5k">$1,000 - $5,000</option>
+                  <option value="5k-10k">$5,000 - $10,000</option>
+                  <option value="not-sure">Not sure? Let's discuss!</option>
                 </select>
               </div>
               <div class="field">
