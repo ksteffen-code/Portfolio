@@ -1,32 +1,52 @@
-body {
-  background-color: white;
-}
-
 nav {
   background-color: var(--forest);
 }
 
 h2 {
-  background-color: var(--sage);
-  width: 40%;
   padding: 25px 80px;
   font-size: 30px;
-  text-align: right;
   border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
 }
 
-p {
-  background-color: var(--ivory);
+main p {
+  background-color: var(--sage);
   margin: 50px 100px;
-  padding: 50px;
+  padding: var(--section-pad);
   border-radius: var(--radius-lg);
+}
+
+.page-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 75px 100px;
+  border-radius: var(--radius-lg);
+}
+
+.page-hero img {
+  width: 100%;
+  height: auto;
+}
+
+.mockup-image {
+  width: min(90%, 650px);
+  height: auto;
+  margin: 50px auto;
+}
+
+.page-hero-text {
+  text-align: center;
 }
 
 .tech-stack {
   display: flex;
+  background-color: var(--sage);
   flex-wrap: wrap;
   gap: 20px;
   margin: 50px 100px;
+  padding: 50px;
+  border-radius: var(--radius-lg);
 }
 
 .tech-item {
@@ -39,8 +59,13 @@ p {
   padding: 50px 30px;
 }
 
+.tech-item img {
+  width: 80px;
+  height: 80px;
+}
+
 .tech-item p {
-  background-color: none;
+  background-color: transparent;
   margin: 0;
   padding: 0;
 }
@@ -48,24 +73,29 @@ p {
 .behind-design {
   display: grid;
   grid-template-columns: 3fr 2fr;
-  align-items: stretch;
+  align-items: center;
+  gap: 40px;
+  margin: 50px 100px;
+}
+
+.behind-design p {
+  margin: 0;
 }
 
 .behind-design-grid {
   display: grid;
   grid-template-columns: 1fr 1.4fr 1fr;
-  grid-template-rows: repeat(6, 1fr);
-  gap: 6px;
-  height: 100%;
-  min-height: 460px;
+  grid-template-rows: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  height: 500px;
 }
 
 .behind-design-grid img,
 .color-swatches {
   width: 100%;
   height: 100%;
+  min-height: 0;
   object-fit: cover;
-  padding: 6px;
 }
 
 .top-left {
@@ -106,4 +136,175 @@ p {
 
 .color-swatches div {
   flex: 1;
+}
+
+.view-site-text {
+  background-color: var(--sage);
+  border-radius: var(--radius-lg);
+  margin: 50px 100px;
+  padding: 50px;
+}
+
+main .view-site-text p {
+  background: none;
+  margin: 0 0 30px;
+  padding: 0;
+}
+
+.view-site .mockup-image {
+  width: 100%;
+  margin: 50px 0 50px 75px;
+}
+
+.site-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.view-site {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 800px) {
+  h2 {
+    padding: 25px 50px;
+  }
+
+  main p {
+    margin: 50px;
+  }
+
+  .page-hero {
+    gap: 0;
+    margin: 50px;
+    padding: 0;
+  }
+
+  .page-hero img {
+    width: 100%;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .behind-design {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 20px;
+  }
+
+  .behind-design p {
+    margin: 50px;
+  }
+
+  .behind-design-grid {
+    height: 400px;
+    margin: 0 50px;
+  }
+
+  .tech-stack {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 x 2 */
+    gap: 15px;
+    margin: 50px;
+    padding: 20px;
+  }
+
+  .tech-item {
+    padding: 30px 10px;
+    text-align: center;
+  }
+
+  .view-site {
+    grid-template-columns: 1fr;
+  }
+
+  .view-site .mockup-image {
+    margin: 20px auto;
+    width: 70%;
+  }
+
+  .view-site-text {
+    margin: 0 50px 40px;
+    padding: var(--section-pad);
+  }
+}
+
+@media (max-width: 600px) {
+  main p {
+    margin: 20px;
+  }
+
+  .page-hero {
+    grid-template-columns: 1fr;
+    margin: 20px;
+  }
+
+  .page-hero img {
+    width: 80%;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .view-site-text,
+  .behind-design p,
+  .behind-design-grid,
+  .tech-stack {
+    margin: 0 20px 20px;
+  }
+
+  h2 {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  h2 {
+    font-size: 24px;
+    padding: 20px;
+  }
+
+  main p {
+    font-size: 1.1rem;
+  }
+
+  .behind-design {
+    margin: 0 20px 20px;
+  }
+
+  .behind-design p,
+  .behind-design-grid {
+    margin: 0;
+  }
+
+  .behind-design-grid {
+    height: 320px;
+    gap: 6px;
+  }
+
+  .view-site .mockup-image {
+    width: 90%;
+  }
+
+  .site-actions {
+    gap: 12px;
+  }
+
+  .site-actions .btn {
+    width: 100%;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+  }
+}
+
+@media (max-width: 400px) {
+    .page-hero img {
+        width: 100%;
+    }
 }

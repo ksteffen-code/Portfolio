@@ -6,10 +6,10 @@
     <meta name="description" content="Kaylee Steffen - front-end developer" />
     <link
       rel="icon"
-      href="assets/images/logo/favicon.png"
+      href="../assets/images/logo/favicon.png"
       type="image/x-icon"
     />
-    <title>Kaylee Steffen</title>
+    <title>Booked | Kaylee Steffen</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,8 +24,8 @@
     <!--HEADER/NAVIGATION-->
     <header class="hero">
       <nav class="site-nav" aria-label="Main">
-        <a href="../home.html"
-          ><img src="../assets/images/logo/nav.svg" alt="Logo"
+        <a href="../home.html" class="logo"
+          ><img src="../assets/images/logo/nav.svg" alt="Kaylee Steffen, home"
         /></a>
         <button
           class="menu-toggle"
@@ -35,15 +35,12 @@
         >
           <span></span>
         </button>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li>
-            <a href="#skills" class="nav-padding">Experience</a>
+            <a href="../projects.html" class="nav-padding">Projects</a>
           </li>
           <li>
-            <a href="#projects" class="nav-padding">Projects</a>
-          </li>
-          <li>
-            <a href="#about" class="nav-padding">About</a>
+            <a href="../about.html" class="nav-padding">About</a>
           </li>
           <li>
             <a href="../contact.html" class="btn btn-light">Contact Me</a>
@@ -51,61 +48,63 @@
         </ul>
       </nav>
 
-      <div class="hero-media">
-        <div class="portrait">
+      <div class="page-hero">
+        <div class="mockup">
           <img
-            src="../assets/behind-design/booked/mockupview.jpg"
+            src="../assets/images/mockups/laptop/booked.png"
             alt="Laptop and phone mockup of booked website."
           />
         </div>
-      </div>
 
-      <div class="hero-text">
-        <h1>Booked</h1>
+        <div class="page-hero-text">
+          <h1>Booked</h1>
+          <p>A home for my book reviews and ratings.</p>
+          <div class="page-hero-actions">
+            <a href="https://booked.com" class="btn btn-outline"
+              >Visit Booked</a
+            >
+          </div>
+        </div>
       </div>
     </header>
     <main>
-      <h2>About the Project</h2>
+      <h2 class="section-label">// About the Project</h2>
       <p>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-        commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing
-        elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
-        ut aliquip ex ea commodo consequat.
+        Booked is a book review website where I share my thoughts and ratings
+        for the books I've read. It allows me to keep track of my reading
+        progress and provide detailed reviews for each book.
       </p>
 
-      <h2>Behind the Design</h2>
+      <h2 class="section-label">// Behind the Design</h2>
       <div class="behind-design">
         <div class="behind-design-grid">
           <img
-            src="../assets/behind-design/booked/left-top.png"
+            src="../assets/images/behind-design/booked/left-top.png"
             alt=""
             class="top-left"
           />
           <img
-            src="../assets/behind-design/booked/top-middle.png"
+            src="../assets/images/behind-design/booked/top-middle.png"
             alt=""
             class="top-middle"
           />
           <img
-            src="../assets/behind-design/booked/right-top.png"
+            src="../assets/images/behind-design/booked/right-top.png"
             alt=""
             class="top-right"
           />
           <img
-            src="../assets/behind-design/booked/left-bottom.png"
+            src="../assets/images/behind-design/booked/left-bottom.png"
             alt=""
             class="bottom-left"
           />
           <img
-            src="../assets/behind-design/booked/bottom-middle.png"
+            src="../assets/images/behind-design/booked/bottom-middle.png"
             alt=""
             class="bottom-middle"
           />
           <img
-            src="../assets/behind-design/booked/right-bottom.png"
+            src="../assets/images/behind-design/booked/right-bottom.png"
             alt=""
             class="bottom-right"
           />
@@ -118,16 +117,13 @@
           </div>
         </div>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-          aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet,
-          consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-          labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-          exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          The design of Booked was inspired by a clean and minimalist aesthetic,
+          with a focus on readability and user experience. The color palette was
+          chosen to create a calming and inviting atmosphere, while the layout
+          ensures that content is easily accessible and navigable.
         </p>
       </div>
-      <h2>Features</h2>
+      <h2 class="section-label">// Features</h2>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
@@ -137,7 +133,7 @@
         Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
         ut aliquip ex ea commodo consequat.
       </p>
-      <h2>The Tech Stack</h2>
+      <h2 class="section-label">// The Tech Stack</h2>
       <div class="tech-stack">
         <div class="tech-item">
           <img src="../assets/images/tech/html.png" alt="" />
@@ -156,21 +152,29 @@
           <p>Visual Studio Code</p>
         </div>
       </div>
-      <h2>View the Site</h2>
-      <img
-        src="../assets/behind-design/booked/site-view.png"
-        alt="Booked Project"
-      />
-      <p>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-        commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing
-        elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
-        ut aliquip ex ea commodo consequat.
-      </p>
-      <h2>Key Takeaways</h2>
+
+      <h2 class="section-label">// View the Site</h2>
+      <div class="view-site">
+        <img
+          src="../assets/images/mockups/laptop/booked.png"
+          alt="Booked Project"
+          class="mockup-image"
+        />
+        <div class="view-site-text">
+          <p>
+            View the live site to experience the project firsthand or visit the repository to explore the code.
+          </p>
+          <div class="site-actions">
+            <a href="https://github.com/ksteffen-code/Booked" target="_blank" class="btn btn-outline"
+              >Visit the Repository</a
+            >
+            <a href="https://booked.com" target="_blank" class="btn btn-outline"
+              >Visit Site</a
+            >
+          </div>
+        </div>
+      </div>
+      <h2 class="section-label">//Key Takeaways</h2>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
@@ -183,10 +187,9 @@
     </main>
     <footer>
       <ul class="footer-links">
-        <li><a href="#skills">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
       </ul>
       <div class="footer-logo">
         <a href="../home.html"
