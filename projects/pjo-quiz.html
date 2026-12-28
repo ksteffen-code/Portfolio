@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Kaylee Steffen - front-end developer" />
+    <link
+      rel="icon"
+      href="../assets/images/logo/favicon.png"
+      type="image/x-icon"
+    />
+    <title>PJO Cabin Quiz | Kaylee Steffen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Thasadith:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="../style.css" rel="stylesheet" type="text/css" />
+    <link href="project.css" rel="stylesheet" type="text/css" />
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <!--HEADER/NAVIGATION-->
+    <header class="hero">
+      <nav class="site-nav" aria-label="Main">
+        <a href="../home.html" class="logo"
+          ><img src="../assets/images/logo/nav.svg" alt="Kaylee Steffen, home"
+        /></a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Menu"
+        >
+          <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li>
+            <a href="../projects.html" class="nav-padding">Projects</a>
+          </li>
+          <li>
+            <a href="../about.html" class="nav-padding">About</a>
+          </li>
+          <li>
+            <a href="../contact.html" class="btn btn-light">Contact Me</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="page-hero">
+        <div class="mockup">
+          <img
+            src="../assets/images/mockups/laptop/pjo-cabin-quiz.png"
+            alt="Laptop and phone mockup of PJO Cabin Quiz."
+          />
+        </div>
+
+        <div class="page-hero-text">
+          <h1>Percy Jackson Cabin Quiz</h1>
+          <p>
+            Find out who your godly parent is in the Percy Jackson universe.
+          </p>
+          <div class="page-hero-actions">
+            <a href="https://pjo-cabin-quiz.com" class="btn btn-outline"
+              >Visit PJO Cabin Quiz</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h2 class="section-label">// About the Project</h2>
+      <p>
+        I am a huge fan of the Percy Jackson series, and I wanted to create a
+        quiz to help discover who your godly parent is in the Percy Jackson
+        universe.
+      </p>
+
+      <h2 class="section-label">// Behind the Design</h2>
+      <p>
+        The design of the Percy Jackson Cabin Quiz was inspired by the colors of
+        the Camp Half-Blood logo. For each of the gods or goddesses, I used a
+        color that reflects the essence of each of them, creating a unique and
+        visually appealing design for the quiz.
+      </p>
+      <h2 class="section-label">// Features</h2>
+      <p>
+        This quiz contains fifteen questions that help determine your godly
+        parent in the Percy Jackson universe. If there is a tie in the
+        responses, the quiz will provide you a tie-breaker question between the
+        two tied options. For each of the results, the quiz contains a
+        description of the godly parent and their associated traits, along with
+        the other campers and the two closest matches.
+      </p>
+      <h2 class="section-label">// The Tech Stack</h2>
+      <div class="tech-stack">
+        <div class="tech-item">
+          <img src="../assets/images/tech/html.png" alt="" />
+          <p>HTML</p>
+        </div>
+        <div class="tech-item">
+          <img src="../assets/images/tech/css.png" alt="" />
+          <p>CSS</p>
+        </div>
+        <div class="tech-item">
+          <img src="../assets/images/tech/javascript.png" alt="" />
+          <p>JavaScript</p>
+        </div>
+        <div class="tech-item">
+          <img src="../assets/images/tech/vscode.png" alt="" />
+          <p>Visual Studio Code</p>
+        </div>
+        <div class="tech-item">
+          <img src="../assets/images/tech/react.png" alt="" />
+          <p>React</p>
+        </div>
+      </div>
+
+      <h2 class="section-label">// View the Site</h2>
+      <div class="view-site">
+        <img
+          src="../assets/images/mockups/laptop/booked.png"
+          alt="Booked Project"
+          class="mockup-image"
+        />
+        <div class="view-site-text">
+          <p>
+            View the live site to experience the project firsthand or visit the
+            repository to explore the code.
+          </p>
+          <div class="site-actions">
+            <a
+              href="https://github.com/ksteffen-code/Booked"
+              target="_blank"
+              class="btn btn-outline"
+              >Visit the Repository</a
+            >
+            <a href="https://booked.com" target="_blank" class="btn btn-outline"
+              >Visit Site</a
+            >
+          </div>
+        </div>
+      </div>
+      <h2 class="section-label">//Key Takeaways</h2>
+      <p>
+        This was my first React project, so I learned a lot about
+        component-based architecture. I learned to manage state with useState,
+        show different screens with conditional rendering, and generate
+        questions and answers from a separate data file.
+      </p>
+      <p>
+        I learned that files in the public folder are served from the site's
+        root, so public/favicon.png is referenced as /favicon.png. This helped
+        me understand the difference between where a file lives in my project
+        and the address the browser uses to find it.
+      </p>
+      <p>
+        Overall, this project gave me a solid foundation in React and helped
+        me understand how to structure a React application effectively.
+      </p>
+    </main>
+    <footer>
+      <ul class="footer-links">
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-logo">
+        <a href="../home.html"
+          ><img src="../assets/images/logo/nav.svg" alt="Kaylee Steffen"
+        /></a>
+      </div>
+      <ul class="social-links">
+        <li>
+          <a
+            href="https://github.com/ksteffen-code"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><img src="../assets/images/footer/github.png" alt=""
+          /></a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/kaylee-steffen2435"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><img src="../assets/images/footer/linkedin.png" alt=""
+          /></a>
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
