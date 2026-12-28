@@ -539,6 +539,34 @@
   font-size: 0.95rem;
 }
 
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.status .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #999;
+}
+
+.status.in-progress .dot {
+  background-color: #ffcc00;
+}
+
+.status.completed .dot {
+  background-color: #00cc00;
+}
+
+.status.coming-soon .dot {
+  background-color: #ff6600;
+}
+
 @media (max-width: 1200px) {
   .work-image {
     place-items: center;
