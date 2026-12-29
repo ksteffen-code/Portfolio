@@ -73,6 +73,14 @@ button:focus-visible {
   font-display: swap;
 }
 
+@font-face {
+    font-family: "Amsterdam";
+    src: url("assets/font/Amsterdam.ttf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 h1,
 h2,
 h3,
