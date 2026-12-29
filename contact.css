@@ -153,7 +153,7 @@ body.no-scroll {
   .form-actions {
     flex-direction: column;
   }
-  
+
   .form-actions .btn {
     flex: 1 1 0;
   }
@@ -180,7 +180,7 @@ body.no-scroll {
 .popuptext {
   position: relative;
   width: 100%;
-  max-width: 26rem;
+  max-width: 35rem;
   padding: 3rem 2rem 2.5rem;
   background-color: var(--ivory);
   color: var(--forest);
@@ -193,8 +193,8 @@ body.no-scroll {
   font-size: clamp(1.15rem, 4vw, 1.4rem);
 }
 .popuptext .signature {
-  margin: 1.5rem 0 0;
-  font-family: "Ephesis", cursive;
+  margin: 3.5rem 0 2rem;
+  font-family: "Amsterdam", cursive;
   font-size: 2rem;
 }
 
